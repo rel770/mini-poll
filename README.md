@@ -67,5 +67,3 @@ export default tseslint.config([
   },
 ])
 ```
-# mini-poll
-# mini-poll
